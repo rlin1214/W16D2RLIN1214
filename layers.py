@@ -35,6 +35,6 @@ def test_learned_affine():
     layer = LearnedAffine(dim=8)
     x = torch.randn(4, 8)
     y = layer(x)
-    assert y.shape == None ### fill in the shape of y ###
-    assert sum(p.numel() for p in layer.parameters()) == None ### fill in the number of parameters ###
+    assert y.shape == (4, 8)
+    assert sum(p.numel() for p in layer.parameters()) == 16
 
